@@ -1,3 +1,10 @@
+import heroPebImg from '../assets/images/hero_peb_structure_1796451176292.jpg';
+import tekla3dImg from '../assets/images/tekla_3d_model_1796451176210.jpg';
+import fabricationShopImg from '../assets/images/steel_fabrication_shop_1796451177494.jpg';
+import connectionsImg from '../assets/images/structural_connections_1796451176767.jpg';
+import mezzanineImg from '../assets/images/mezzanine_industrial_1796451178189.jpg';
+import teamStudioImg from '../assets/images/engineering_team_studio_1796451177747.jpg';
+
 export type PageId = 'home' | 'about' | 'services' | 'contact';
 
 export const COMPANY_INFO = {
@@ -22,12 +29,12 @@ export const COMPANY_INFO = {
 };
 
 export const IMAGES = {
-  heroPeb: '/src/assets/images/hero_peb_structure_1796451176292.jpg',
-  tekla3d: '/src/assets/images/tekla_3d_model_1796451176210.jpg',
-  fabricationShop: '/src/assets/images/steel_fabrication_shop_1796451177494.jpg',
-  connections: '/src/assets/images/structural_connections_1796451176767.jpg',
-  mezzanine: '/src/assets/images/mezzanine_industrial_1796451178189.jpg',
-  teamStudio: '/src/assets/images/engineering_team_studio_1796451177747.jpg',
+  heroPeb: heroPebImg,
+  tekla3d: tekla3dImg,
+  fabricationShop: fabricationShopImg,
+  connections: connectionsImg,
+  mezzanine: mezzanineImg,
+  teamStudio: teamStudioImg,
 };
 
 export interface CoreServiceItem {
